@@ -1,0 +1,287 @@
+{
+  "@@locale": "pt",
+  "searchTitleAppBar": "Busca",
+  "@searchTitleAppBar": {
+    "description": "Título da AppBar na tela de busca"
+  },
+  "modeDarkTooltip": "Ir para escuro",
+  "@modeDarkTooltip": {
+    "description": "Tooltip para o botão que muda o modo para escuro"
+  },
+  "modeLightTooltip": "Ir para claro",
+  "@modeLightTooltip": {
+    "description": "Tooltip para o botão que muda o modo para claro"
+  },
+  "searchHint": "Buscar Digimon",
+  "@searchHint": {
+    "description": "Texto de dica no campo de busca"
+  },
+  "noResultsSearch": "Pesquise por um Digimon acima",
+  "@noResultsSearch": {
+    "description": "Texto exibido quando não há resultados na busca"
+  },
+  "favoritesTooltip": "Favoritos",
+  "@favoritesTooltip": {
+    "description": "Tooltip para o botão que leva à tela de favoritos"
+  },
+  "dbError": "Erro ao carregar banco de dados",
+  "@dbError": {
+    "description": "Mensagem exibida quando ocorre um erro ao carregar o banco de dados"
+  },
+  "favoritesTitleAppBar": "Favoritos",
+  "@favoritesTitleAppBar": {
+    "description": "Título da AppBar na tela de favoritos"
+  },
+  "favoritesErrorLoading": "Erro: {error}",
+  "@favoritesErrorLoading": {
+    "description": "Mensagem exibida quando ocorre erro ao carregar favoritos",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Timeout"
+      }
+    }
+  },
+  "favoritesNoData": "Nenhum favorito ainda",
+  "@favoritesNoData": {
+    "description": "Mensagem exibida quando não há Digimons favoritos"
+  },
+  "detailsErrorLoading": "Erro ao carregar detalhes\n{error}",
+  "@detailsErrorLoading": {
+    "description": "Mensagem exibida quando ocorre erro ao carregar detalhes do Digimon",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Timeout"
+      }
+    }
+  },
+  "detailsAddFavorite": "Adicionado aos favoritos!",
+  "@detailsAddFavorite": {
+    "description": "Mensagem exibida quando um Digimon é adicionado aos favoritos"
+  },
+  "detailsRemoveFavorite": "Removido dos favoritos!",
+  "@detailsRemoveFavorite": {
+    "description": "Mensagem exibida quando um Digimon é removido dos favoritos"
+  },
+  "detailsStatusLevelTitle": "Status - Level {level}",
+  "@detailsStatusLevelTitle": {
+    "description": "Título da seção de status com o nível do Digimon",
+    "placeholders": {
+      "level": {
+        "type": "String",
+        "example": "99"
+      }
+    }
+  },
+  "detailsButtonLevel1": "Ver Lv. 1",
+  "@detailsButtonLevel1": {
+    "description": "Botão para mostrar status do Digimon no nível 1"
+  },
+  "detailsButtonLevel99": "Ver Lv. 99",
+  "@detailsButtonLevel99": {
+    "description": "Botão para mostrar status do Digimon no nível 99"
+  },
+  "detailsTitleColumn1": "Atributo",
+  "@detailsTitleColumn1": {
+    "description": "Título da coluna de atributos na tabela de status"
+  },
+  "detailsTitleColumn2": "Valor",
+  "@detailsTitleColumn2": {
+    "description": "Título da coluna de valores na tabela de status"
+  },
+  "detailsStatusHP": "PV",
+  "@detailsStatusHP": {
+    "description": "Abreviação para Pontos de Vida (HP)"
+  },
+  "detailsStatusSP": "PH",
+  "@detailsStatusSP": {
+    "description": "Abreviação para Pontos de Habilidade (SP)"
+  },
+  "detailsStatusATK": "ATQ",
+  "@detailsStatusATK": {
+    "description": "Abreviação para Ataque (ATK)"
+  },
+  "detailsStatusDEF": "DEF",
+  "@detailsStatusDEF": {
+    "description": "Abreviação para Defesa (DEF)"
+  },
+  "detailsStatusINT": "INT",
+  "@detailsStatusINT": {
+    "description": "Abreviação para Inteligência (INT)"
+  },
+  "detailsStatusSPI": "ESP",
+  "@detailsStatusSPI": {
+    "description": "Abreviação para Espírito (SPI)"
+  },
+  "detailsStatusSPD": "VEL",
+  "@detailsStatusSPD": {
+    "description": "Abreviação para Velocidade (SPD)"
+  },
+  "detailsTitleAtribute": "Atributos Resistentes:",
+  "@detailsTitleAtribute": {
+    "description": "Título da seção de atributos resistentes"
+  },
+  "detailsTitleElements": "Elementos Resistentes:",
+  "@detailsTitleElements": {
+    "description": "Título da seção de elementos resistentes"
+  },
+  "detailsTitleEvolutions": "Evoluções:",
+  "@detailsTitleEvolutions": {
+    "description": "Título da seção de evoluções"
+  },
+  "detailsTitleEvolutionRequirements": "Requerimentos de Evolução:",
+  "@detailsTitleEvolutionRequirements": {
+    "description": "Título da seção de requerimentos de evolução"
+  },
+  "detailsShowLess": "Ver menos",
+  "@detailsShowLess": {
+    "description": "Botão para mostrar menos texto"
+  },
+  "detailsShowMore": "Ver mais",
+  "@detailsShowMore": {
+    "description": "Botão para mostrar mais texto"
+  },
+  "detailsSource": "Fonte: {url}",
+  "@detailsSource": {
+    "description": "Texto para indicar a fonte de uma informação, seguido da URL",
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "https://wikimon.net"
+      }
+    }
+  },
+  "detailsTitleDeDigivolutions": "De-digivoluções:",
+  "@detailsTitleDeDigivolutions": {
+    "description": "Título da seção de de-digivoluções"
+  },
+  "detailsTitleBasicInfo": "Informações Básicas",
+  "@detailsTitleBasicInfo": {
+    "description": "Título da seção de informações básicas"
+  },
+  "detailsAtribute": "Atributo:",
+  "@detailsAtribute": {
+    "description": "Texto para indicar o atributo do Digimon"
+  },
+  "detailsGeneration": "Geração:",
+  "@detailsGeneration": {
+    "description": "Texto para indicar a geração do Digimon"
+  },
+  "detailsType": "Tipo:",
+  "@detailsType": {
+    "description": "Texto para indicar o tipo do Digimon"
+  },
+  "detailsPersonality": "Personalidade:",
+  "@detailsPersonality": {
+    "description": "Texto para indicar a personalidade do Digimon"
+  },
+  "detailsData": "Dados",
+  "@detailsData": {
+    "description": "Texto para indicar o tipo Dados do Digimon"
+  },
+  "detailsVaccine": "Vacina",
+  "@detailsVaccine": {
+    "description": "Texto para indicar o tipo Vacina do Digimon"
+  },
+  "detailsVirus": "Vírus",
+  "@detailsVirus": {
+    "description": "Texto para indicar o tipo Vírus do Digimon"
+  },
+  "detailsDark": "Escuro",
+  "@detailsDark": {
+    "description": "Texto para indicar o tipo Escuro do Digimon"
+  },
+  "detailsEarth": "Terra",
+  "@detailsEarth": {
+    "description": "Texto para indicar o tipo Terra do Digimon"
+  },
+  "detailsElec": "Elétrico",
+  "@detailsElec": {
+    "description": "Texto para indicar o tipo Elétrico do Digimon"
+  },
+  "detailsFire": "Fogo",
+  "@detailsFire": {
+    "description": "Texto para indicar o tipo Fogo do Digimon"
+  },
+  "detailsIce": "Gelo",
+  "@detailsIce": {
+    "description": "Texto para indicar o tipo Gelo do Digimon"
+  },
+  "detailsLight": "Luz",
+  "@detailsLight": {
+    "description": "Texto para indicar o tipo Luz do Digimon"
+  },
+  "detailsNull": "Neutro",
+  "@detailsNull": {
+    "description": "Texto para indicar o tipo Neutro do Digimon"
+  },
+  "detailsPlant": "Planta",
+  "@detailsPlant": {
+    "description": "Texto para indicar o tipo Planta do Digimon"
+  },
+  "detailsSteel": "Aço",
+  "@detailsSteel": {
+    "description": "Texto para indicar o tipo Aço do Digimon"
+  },
+  "detailsWater": "Água",
+  "@detailsWater": {
+    "description": "Texto para indicar o tipo Água do Digimon"
+  },
+  "detailsWind": "Vento",
+  "@detailsWind": {
+    "description": "Texto para indicar o tipo Vento do Digimon"
+  },
+  "detailsAttributeVaccine": "Vacina",
+  "@detailsAttributeVaccine": {
+    "description": "Texto para indicar o atributo Vacina do Digimon"
+  },
+  "detailsAttributeData": "Dados",
+  "@detailsAttributeData": {
+    "description": "Texto para indicar o atributo Dados do Digimon"
+  },
+  "detailsAttributeVirus": "Vírus",
+  "@detailsAttributeVirus": {
+    "description": "Texto para indicar o atributo Vírus do Digimon"
+  },
+  "detailsAttributeFree": "Livre",
+  "@detailsAttributeFree": {
+    "description": "Texto para indicar o atributo Livre do Digimon"
+  },
+  "detailsAttributeVariable": "Variável",
+  "@detailsAttributeVariable": {
+    "description": "Texto para indicar o atributo Variável do Digimon"
+  },
+  "detailsAttributeUnknown": "Desconhecido",
+  "@detailsAttributeUnknown": {
+    "description": "Texto para indicar o atributo Desconhecido do Digimon"
+  },
+  "detailsAttributeNoData": "Sem Dados",
+  "@detailsAttributeNoData": {
+    "description": "Texto para indicar o atributo Sem Dados do Digimon"
+  },
+  "detailsSymbolHintTitle": "Explicações dos Símbolos",
+  "@detailsSymbolHintTitle": {
+    "description": "Título para o diálogo que explica os símbolos usados nos detalhes do Digimon"
+  },
+  "detailsSymbol2xDamage": "2x Dano",
+  "@detailsSymbol2xDamage": {
+    "description": "Explicação para o símbolo de 2x dano"
+  },
+  "detailsSymbol1HalfDamage": "1.5x Dano",
+  "@detailsSymbol1HalfDamage": {
+    "description": "Explicação para o símbolo de 1.5x dano"
+  },
+  "detailsSymbolHalfDamage": "0.5x Dano",
+  "@detailsSymbolHalfDamage": {
+    "description": "Explicação para o símbolo de 0.5x dano"
+  },
+  "detailsSymbolNoEffect": "Sem Efeito",
+  "@detailsSymbolNoEffect": {
+    "description": "Explicação para o símbolo de sem efeito"
+  },
+  "detailsSymbolNoDamage": "Sem Dano",
+  "@detailsSymbolNoDamage": {
+    "description": "Explicação para o símbolo de sem dano"
+  }
+}
